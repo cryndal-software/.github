@@ -15,13 +15,13 @@
 
 ## About Cryndal
 
-**Cryndal is an independent Android software studio based in Bangladesh.** We build small, fast, privacy-first apps that do their job properly — and we ship them free, with no ads and no account.
+**Cryndal is an independent Android developer project from Bangladesh — built and maintained by one person.** Every app here is designed, coded and released by the same hands, with a simple goal: small, fast, privacy-first Android apps that do their job properly, shipped free with no ads and no account.
 
-Most mainstream apps grow heavier every year: installs bloat past 100 MB, features hide behind subscriptions, and usage data leaves your phone without asking. We take the opposite path. Every Cryndal app starts from a clear problem, is built to stay light on older devices, works offline wherever it can, and keeps your data on your device.
+Most mainstream apps grow heavier every year: installs bloat past 100 MB, features hide behind subscriptions, and usage data leaves your phone without asking. Cryndal takes the opposite path. Each app starts from a clear problem, is built to stay light on older devices, and keeps your data on your device.
 
-We write our apps in **Kotlin** for Android, with a preference for native components over layers of frameworks. Open source where it makes sense, and a release we tell you about only when it is actually ready.
+I write the apps in **Kotlin** for Android, with a preference for native components over layers of frameworks. Open source where it makes sense, and a release goes out only when it is actually ready.
 
-## What we make
+## What I build
 
 | App | What it does | Platform |
 | --- | --- | --- |
@@ -33,13 +33,12 @@ We write our apps in **Kotlin** for Android, with a preference for native compon
 | **[Cryndal Chat](https://github.com/cryndal-software/Cryndal-Chat)** | Serverless, end-to-end encrypted messaging, voice calling and secure file sharing. | Android |
 | **[ButtonX](https://github.com/cryndal-software/ButtonX)** | Key remapper for Android. | Android |
 
-## Our principles
+## Principles
 
 - **Free, and genuinely free.** No ad SDKs, no paid tiers, no trials ticking down.
 - **Small on purpose.** Light downloads and smooth performance on older phones.
 - **Private by default.** No tracking, no telemetry. Your files and messages stay yours.
-- **Offline first.** The core of every app works without a network.
-- **One job done right.** We would rather ship one careful app than five rushed ones.
+- **Built to last.** No subscriptions, no forced accounts, no planned obsolescence — an app stays useful for as long as it runs on your phone.
 
 ## Get involved
 
