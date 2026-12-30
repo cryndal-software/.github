@@ -1,42 +1,51 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Cryndal — big features in tiny Android apps" width="100%">
+  <a href="https://cryndal.xyz">
+    <img src="assets/banner.svg" alt="Cryndal — big features in tiny Android apps" width="100%">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://cryndal.xyz">Website</a> &nbsp;·&nbsp;
-  <a href="https://cryndal.xyz/browser">Apps</a> &nbsp;·&nbsp;
-  <a href="mailto:contact.cryndal@gmail.com">Email</a>
+  <a href="https://cryndal.xyz"><img src="https://img.shields.io/badge/Website-cryndal.xyz-4F8CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="mailto:contact.cryndal@gmail.com"><img src="https://img.shields.io/badge/Email-contact.cryndal@gmail.com-22D3EE?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Platform-Android-3DD68C?style=flat-square&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Based_in-Bangladesh-F5A524?style=flat-square" alt="Made in Bangladesh">
 </p>
 
 ---
 
-## What we build
+## About Cryndal
 
-Cryndal makes small, fast Android apps that each do one job properly. No bloated installs, no sign-up walls, no trackers. Everything works offline where it can, and your files stay on your phone.
+**Cryndal is an independent Android software studio based in Bangladesh.** We build small, fast, privacy-first apps that do their job properly — and we ship them free, with no ads and no account.
 
-## Apps
+Most mainstream apps grow heavier every year: installs bloat past 100 MB, features hide behind subscriptions, and usage data leaves your phone without asking. We take the opposite path. Every Cryndal app starts from a clear problem, is built to stay light on older devices, works offline wherever it can, and keeps your data on your device.
 
-| App | What it does |
-| --- | --- |
-| **[Cryndal Code](https://github.com/cryndal-software/Cryndal-Code)** | Native Android coding agent with a local OpenCode runtime. Code smarter, anywhere. |
-| **[Cryndal Browser](https://github.com/cryndal-software/cryndal-browser)** | Android browser with a built-in AI assistant, userscripts, extensions, ad blocking and media detection. |
-| **[Cryndal Tube](https://github.com/cryndal-software/cryndal-tube)** | Standalone video downloader for YouTube, Facebook, TikTok and X. |
-| **[Cryndal Files](https://github.com/cryndal-software/cryndal-files)** | File manager with archive support, APK inspection and offline sharing over Wi-Fi Direct. |
-| **[Cryndal PDF](https://github.com/cryndal-software/cryndal-pdf)** | All your PDF tools in one place. |
-| **[Cryndal Chat](https://github.com/cryndal-software/Cryndal-Chat)** | Serverless, end-to-end encrypted messaging, calling and file sharing. |
-| **[ButtonX](https://github.com/cryndal-software/ButtonX)** | Key remapper for Android. |
+We write our apps in **Kotlin** for Android, with a preference for native components over layers of frameworks. Open source where it makes sense, and a release we tell you about only when it is actually ready.
 
-## How we work
+## What we make
 
-- **Free, with no ads.** No ad SDKs, no paid tiers, no accounts.
-- **Small on purpose.** Every app is built to stay light and fast on older phones.
-- **Private by default.** No tracking, no telemetry. Your data stays on your device.
-- **Offline first.** Core features work without a network.
+| App | What it does | Platform |
+| --- | --- | --- |
+| **[Cryndal Code](https://cryndal.xyz/code)** | Native Android coding agent with a local OpenCode runtime. Repo: [Cryndal-Code](https://github.com/cryndal-software/Cryndal-Code) | Android |
+| **[Cryndal Browser](https://cryndal.xyz/browser)** | Android browser with a built-in AI assistant, userscripts, extensions, ad blocking, media detection and secure downloads. Repo: [cryndal-browser](https://github.com/cryndal-software/cryndal-browser) | Android |
+| **[Cryndal Tube](https://cryndal.xyz/tube)** | Standalone video downloader for YouTube, Facebook, TikTok and X. Repo: [cryndal-tube](https://github.com/cryndal-software/cryndal-tube) | Android |
+| **[Cryndal Files](https://cryndal.xyz/files)** | File manager with archive support, APK inspection and offline sharing over Wi-Fi Direct. Repo: [cryndal-files](https://github.com/cryndal-software/cryndal-files) | Android |
+| **[Cryndal PDF](https://cryndal.xyz/pdf)** | All your PDF tools in one place — scan, read, edit and manage documents. Repo: [cryndal-pdf](https://github.com/cryndal-software/cryndal-pdf) | Android |
+| **[Cryndal Chat](https://github.com/cryndal-software/Cryndal-Chat)** | Serverless, end-to-end encrypted messaging, voice calling and secure file sharing. | Android |
+| **[ButtonX](https://github.com/cryndal-software/ButtonX)** | Key remapper for Android. | Android |
 
-## Get in touch
+## Our principles
 
-- Website: [cryndal.xyz](https://cryndal.xyz)
-- Email: [contact.cryndal@gmail.com](mailto:contact.cryndal@gmail.com)
-- Issues and bug reports: open an issue on the relevant repository.
+- **Free, and genuinely free.** No ad SDKs, no paid tiers, no trials ticking down.
+- **Small on purpose.** Light downloads and smooth performance on older phones.
+- **Private by default.** No tracking, no telemetry. Your files and messages stay yours.
+- **Offline first.** The core of every app works without a network.
+- **One job done right.** We would rather ship one careful app than five rushed ones.
 
-<sub>© Cryndal</sub>
+## Get involved
+
+- **Website** — [cryndal.xyz](https://cryndal.xyz)
+- **Bug reports and ideas** — open an issue on the app's repository
+- **Email** — [contact.cryndal@gmail.com](mailto:contact.cryndal@gmail.com)
+- **Location** — Bangladesh
+
+<p align="center"><sub>© Cryndal · Big features in tiny Android apps.</sub></p>
