@@ -45,6 +45,7 @@ I write the apps in **Kotlin** for Android, with a preference for native compone
 - **Website** — [cryndal.xyz](https://cryndal.xyz)
 - **Bug reports and ideas** — open an issue on the app's repository
 - **Email** — [contact.cryndal@gmail.com](mailto:contact.cryndal@gmail.com)
+- **Brand and trademark policy** — [Cryndal brand repository](https://github.com/cryndal-software/brand)
 - **Location** — Bangladesh
 
 <p align="center"><sub>© Cryndal · Big features in tiny Android apps.</sub></p>
