@@ -15,11 +15,11 @@
 
 ## About Cryndal
 
-**Cryndal is an independent Android developer project from Bangladesh — built and maintained by one person.** Every app here is designed, coded and released by the same hands, with a simple goal: small, fast, privacy-first Android apps that do their job properly, shipped free with no ads and no account.
+**Cryndal is an independent Android project from Bangladesh, run by one person.** Every app here starts from a problem I hit myself. I choose the features, design the screens, test each build on real phones, track down the bugs and decide when a release is actually ready — with a simple goal: small, fast, privacy-first Android apps that do their job properly, shipped free with no ads and no account.
 
 Most mainstream apps grow heavier every year: installs bloat past 100 MB, features hide behind subscriptions, and usage data leaves your phone without asking. Cryndal takes the opposite path. Each app starts from a clear problem, is built to stay light on older devices, and keeps your data on your device.
 
-I write the apps in **Kotlin** for Android, with a preference for native components over layers of frameworks. Open source where it makes sense, and a release goes out only when it is actually ready.
+The apps are written in **Kotlin** with AI coding assistants in the loop — the same tooling a lot of developers use now — with a preference for native components over layers of frameworks. What stays human is the judgement: what to build, what to cut, and what is good enough to ship. Open source where it makes sense, and a release goes out only when it is actually ready.
 
 ## What I build
 
